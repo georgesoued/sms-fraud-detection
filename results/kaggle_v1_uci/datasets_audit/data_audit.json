@@ -1,0 +1,66 @@
+{
+  "project": "P01 - Fraude SMS et smishing",
+  "step01_raw": {
+    "timestamp_utc": "2026-12-19T05:32:49.907936+00:00",
+    "source": {
+      "name": "UCI SMS Spam Collection",
+      "url": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+      "local_file": "datasets/raw/SMSSpamCollection",
+      "license": "CC BY 4.0 (fiche UCI)",
+      "language": "en",
+      "encoding": "utf-8"
+    },
+    "file_integrity": {
+      "size_bytes": 477907,
+      "sha256": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d"
+    },
+    "num_messages": 5574,
+    "classes_counts": {
+      "ham": 4827,
+      "spam": 747
+    },
+    "missing_label": 0,
+    "missing_text": 0,
+    "empty_text": 0,
+    "smishing_note": "Le spam ne prouve pas la fraude ; un sous-corpus de smishing vérifié reste à constituer.",
+    "output_parquet": "datasets/step01_raw_messages.parquet",
+    "output_parquet_sha256": "ba661c49c365eede1fc150038734131a8ccfc3c37b35d7071b3ee91bcbfd0377"
+  },
+  "step02_masking": {
+    "tags": {
+      "url": "xxurl",
+      "phone": "xxphone",
+      "id": "xxid"
+    },
+    "masked_tokens_total": {
+      "url": 162,
+      "phone_or_num": 743,
+      "code_id": 157
+    },
+    "messages_with_any_mask": 687,
+    "output_parquet": "datasets/step02_masked_messages.parquet",
+    "output_parquet_sha256": "4309229e1302bd4e3ca05f84461436d584ee291081e20d743788d4d3d67e225e"
+  },
+  "step03_grouping_and_splits": {
+    "duplicates_removed": 403,
+    "campaigns": {
+      "method": "similarity",
+      "cosine_threshold": 0.7,
+      "char_ngram": [
+        3,
+        5
+      ],
+      "num_campaigns": 4863,
+      "campaigns_with_2plus_msgs": 167,
+      "messages_in_multi_msg_campaigns": 475,
+      "largest_campaign": 19,
+      "campaigns_with_mixed_labels": 0
+    },
+    "split_counts": {
+      "train": 3621,
+      "validation": 776,
+      "test": 774
+    },
+    "perturbed_test_messages": 774
+  }
+}

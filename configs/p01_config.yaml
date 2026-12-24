@@ -1,0 +1,110 @@
+# Configuration unique du projet P01 - Fraude SMS et smishing.
+# Tous les scripts lisent ce fichier : on change un paramètre ici, pas dans le code.
+
+project: "P01 - Fraude SMS et smishing"
+
+data:
+  raw_file: datasets/raw/SMSSpamCollection
+  encoding: utf-8            # le fichier UCI est en UTF-8 (latin-1 produisait "Â£")
+
+masking:
+  # Balises en un seul mot, absentes de l'anglais courant.
+  # L'ancienne balise <PHONE> devenait le mot "phone" pour TF-IDF.
+  url: xxurl
+  phone: xxphone
+  id: xxid
+
+campaign:
+  method: similarity         # regroupement par similarité du texte masqué entier
+  char_ngram: [3, 5]
+  cosine_threshold: 0.70     # deux SMS à plus de 0,70 de similarité = même campagne
+
+split:
+  seed: 42
+  train: 0.70
+  validation: 0.15           # le reste (0,15) = test fermé
+
+perturbation:
+  seed: 7
+  word_prob: 0.22            # probabilité de modifier un mot de 4 lettres ou plus
+  case_prob: 0.25
+
+seeds: [42, 100, 2026]
+
+tfidf:
+  ngram_range: [1, 2]
+  max_features: 15000
+  sublinear_tf: true
+
+neural:
+  epochs: 8
+  batch_size: 64
+  lr: 0.001
+  max_len: 128
+
+transformers:
+  models:
+    bert: bert-base-uncased
+    roberta: roberta-base
+    xlm_roberta: xlm-roberta-base
+  input_cols: [text_raw, text_masked]
+  max_len: 96
+  batch_size: 32
+  fp16: true
+  regimes:
+    frozen_backbone: {freeze: true, epochs: 5, lr: 0.001}
+    full_finetune: {freeze: false, epochs: 4, lr: 0.00002, warmup_ratio: 0.1}
+
+latency:
+  n_messages: 200            # latence mesurée message par message, sur CPU, pour tous les modèles
+
+calibration:
+  fp_cost: 1.0               # coût d'une fausse alerte
+  fn_cost: 3.0               # coût d'une fraude manquée
+  grid: [0.05, 0.95, 91]
+
+review:
+  budget_max: 0.05           # au plus 5 % des messages envoyés en revue humaine
+
+final:
+  top_k: 3                   # les 3 meilleurs sur validation + la baseline
+  baseline: {model: svm_tfidf, regime: standard, input_col: text_masked}
+  bootstrap: 1000
+
+smoke:                       # test rapide : python run_pipeline.py --smoke
+  n_train: 400
+  n_val: 200
+  n_test: 200
+  seeds: [42]
+  neural_epochs: 1
+  transformer_models: [bert]
+  transformer_epochs: 1
+
+# ------------------------------------------------------------------
+# Étape 08 - Apprentissage sur de nouvelles données (Mishra et Soni, 2022)
+new_data:
+  # Les lots arrivent dans cet ordre : chaque lot est appris par-dessus le modèle précédent.
+  batches:
+    - name: mishra2022
+      raw_file: datasets/raw/mishra2022/Dataset_5971.csv
+    - name: smishtank2023
+      raw_file: datasets/raw/smishtank2023/analysisdataset.csv
+  near_duplicate_threshold: 0.70   # similarité >= 0,70 avec un message UCI = pas vraiment nouveau
+  split_seed: 42
+  adapt_train: 0.50                # part des nouvelles données pour apprendre
+  adapt_val: 0.15                  # pour choisir seuil, époque et décider la mise en production
+                                   # le reste (0,35) = test des nouvelles données, jamais vu
+
+continual:
+  replay_ratio: 1.0                # autant d'anciens messages UCI que de nouveaux (anti-oubli)
+  roberta:
+    checkpoint: roberta-base
+    input_col: text_raw
+    base_epochs: 3                 # entraînement initial sur UCI
+    base_lr: 0.00002
+    adapt_epochs: 3                # adaptation sur les nouvelles données
+    adapt_lr: 0.00001
+    warmup_ratio: 0.1
+  promotion:
+    max_old_drop: 0.01             # le challenger ne doit pas perdre plus de 1 point sur les anciennes données
+    min_new_gain: 0.0              # et doit faire au moins aussi bien sur les nouvelles

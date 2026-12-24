@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# sorties régénérables
+datasets/*.parquet
+datasets/*.csv
+results/runs_transformers/
+results/heldout/
+*.zip
+# Smishtank : conditions de redistribution non vérifiées, à télécharger depuis smishtank.com
+datasets/raw/smishtank2023/*.csv
+results/*/runs_transformers/
+results/*/heldout/
+# registre des modèles : contient des textes Smishtank (licence non vérifiée)
+models/
+# contient des textes Smishtank
+results/*/step08_continual/erreurs_nouvelles_donnees.csv
+
+# guide personnel pas à pas (reste sur le PC)
+GUIDE_KAGGLE.md

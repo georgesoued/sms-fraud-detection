@@ -1,0 +1,13 @@
+model,regime,input_col,seed,n_val,macro_f1,ci95_low,ci95_high,auprc,ece,p95_latency_ms_cpu,train_time_s,n_features
+naive_bayes,standard,text_raw,42,776,0.9324,0.8968,0.9603,0.9615,0.0143,3.7174,0.0306,15000
+naive_bayes,standard,text_raw,100,776,0.9359,0.8956,0.9638,0.9608,0.0146,4.4328,0.0272,15000
+naive_bayes,standard,text_raw,2026,776,0.9359,0.8992,0.9629,0.9613,0.0141,3.5638,0.0281,15000
+svm_tfidf,standard,text_raw,42,776,0.9683,0.9456,0.9884,0.9877,0.0143,2.321,0.0444,15000
+svm_tfidf,standard,text_raw,100,776,0.9708,0.9443,0.9884,0.9877,0.017,2.4682,0.0424,15000
+svm_tfidf,standard,text_raw,2026,776,0.9656,0.9418,0.9853,0.9874,0.0173,2.4421,0.0451,15000
+naive_bayes,standard,text_masked,42,776,0.9463,0.915,0.9704,0.9664,0.0103,3.6601,0.0279,15000
+naive_bayes,standard,text_masked,100,776,0.9463,0.9157,0.9692,0.966,0.0101,3.6901,0.028,15000
+naive_bayes,standard,text_masked,2026,776,0.9497,0.9193,0.9734,0.966,0.0101,4.5675,0.0305,15000
+svm_tfidf,standard,text_masked,42,776,0.9797,0.9634,0.9931,0.9964,0.0134,2.355,0.0416,15000
+svm_tfidf,standard,text_masked,100,776,0.9797,0.9595,0.9924,0.9967,0.0159,2.3782,0.0428,15000
+svm_tfidf,standard,text_masked,2026,776,0.9797,0.963,0.9942,0.9968,0.0164,2.2331,0.0431,15000

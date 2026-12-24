@@ -1,0 +1,19 @@
+modele,variante,lot,seed,promote,gain_new_val,drop_old_val,rule
+svm_tfidf,réentraînement complet,mishra2022,42,True,0.0318,-0.0025,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+svm_tfidf,réentraînement complet,smishtank2023,42,True,0.0633,0.0067,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+svm_tfidf,réentraînement complet,mishra2022,100,True,0.0318,-0.0027,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+svm_tfidf,réentraînement complet,smishtank2023,100,True,0.0633,0.0067,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+svm_tfidf,réentraînement complet,mishra2022,2026,True,0.0318,0.0003,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+svm_tfidf,réentraînement complet,smishtank2023,2026,True,0.0633,0.0067,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+roberta,naïf (nouvelles seules),mishra2022,42,True,0.0,0.0001,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+roberta,naïf (nouvelles seules),smishtank2023,42,False,0.0949,0.3944,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+roberta,replay (nouvelles + rappel),mishra2022,42,True,0.0,0.0001,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+roberta,replay (nouvelles + rappel),smishtank2023,42,True,0.057,0.0,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+roberta,naïf (nouvelles seules),mishra2022,100,True,0.0,0.0,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+roberta,naïf (nouvelles seules),smishtank2023,100,False,0.0633,0.247,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+roberta,replay (nouvelles + rappel),mishra2022,100,True,0.0,0.0027,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+roberta,replay (nouvelles + rappel),smishtank2023,100,True,0.038,0.0044,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+roberta,naïf (nouvelles seules),mishra2022,2026,False,0.0,0.011,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+roberta,naïf (nouvelles seules),smishtank2023,2026,False,0.0506,0.2017,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+roberta,replay (nouvelles + rappel),mishra2022,2026,True,0.0,0.0001,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01
+roberta,replay (nouvelles + rappel),smishtank2023,2026,True,0.038,0.0044,gain_nouvelles >= 0.0 et perte_anciennes <= 0.01

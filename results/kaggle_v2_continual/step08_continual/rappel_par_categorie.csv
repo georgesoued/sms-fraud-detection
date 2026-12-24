@@ -1,0 +1,241 @@
+modele,variante,version,seed,temps_entrainement_s,source,categorie,n,rappel_pct,f1_val_par_epoque
+svm_tfidf,réentraînement complet,v1 (uci),42,0.41,smishtank2023,Account Alert,85,90.6,
+svm_tfidf,réentraînement complet,v1 (uci),42,0.41,smishtank2023,Advertisement,97,83.5,
+svm_tfidf,réentraînement complet,v1 (uci),42,0.41,smishtank2023,Delivery,92,94.6,
+svm_tfidf,réentraînement complet,v1 (uci),42,0.41,smishtank2023,Finance/Crypto,19,84.2,
+svm_tfidf,réentraînement complet,v1 (uci),42,0.41,smishtank2023,Job Advertisement,11,90.9,
+svm_tfidf,réentraînement complet,v1 (uci),42,0.41,smishtank2023,Lawsuits/Settlements,6,100.0,
+svm_tfidf,réentraînement complet,v1 (uci),42,0.41,smishtank2023,Loans/Credit,1,100.0,
+svm_tfidf,réentraînement complet,v1 (uci),42,0.41,smishtank2023,Other,26,57.7,
+svm_tfidf,réentraînement complet,v1 (uci),42,0.41,smishtank2023,Prize/Contest,16,87.5,
+svm_tfidf,réentraînement complet,v1 (uci),42,0.41,smishtank2023,Wrong Number/Romance Scam,16,18.8,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),42,0.41,smishtank2023,Account Alert,85,97.6,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),42,0.41,smishtank2023,Advertisement,97,88.7,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),42,0.41,smishtank2023,Delivery,92,98.9,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),42,0.41,smishtank2023,Finance/Crypto,19,84.2,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),42,0.41,smishtank2023,Job Advertisement,11,90.9,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),42,0.41,smishtank2023,Lawsuits/Settlements,6,100.0,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),42,0.41,smishtank2023,Loans/Credit,1,100.0,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),42,0.41,smishtank2023,Other,26,57.7,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),42,0.41,smishtank2023,Prize/Contest,16,81.2,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),42,0.41,smishtank2023,Wrong Number/Romance Scam,16,18.8,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),42,0.46,smishtank2023,Account Alert,85,98.8,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),42,0.46,smishtank2023,Advertisement,97,95.9,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),42,0.46,smishtank2023,Delivery,92,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),42,0.46,smishtank2023,Finance/Crypto,19,94.7,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),42,0.46,smishtank2023,Job Advertisement,11,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),42,0.46,smishtank2023,Lawsuits/Settlements,6,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),42,0.46,smishtank2023,Loans/Credit,1,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),42,0.46,smishtank2023,Other,26,73.1,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),42,0.46,smishtank2023,Prize/Contest,16,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),42,0.46,smishtank2023,Wrong Number/Romance Scam,16,62.5,
+svm_tfidf,réentraînement complet,v1 (uci),100,0.4,smishtank2023,Account Alert,85,90.6,
+svm_tfidf,réentraînement complet,v1 (uci),100,0.4,smishtank2023,Advertisement,97,83.5,
+svm_tfidf,réentraînement complet,v1 (uci),100,0.4,smishtank2023,Delivery,92,95.7,
+svm_tfidf,réentraînement complet,v1 (uci),100,0.4,smishtank2023,Finance/Crypto,19,84.2,
+svm_tfidf,réentraînement complet,v1 (uci),100,0.4,smishtank2023,Job Advertisement,11,90.9,
+svm_tfidf,réentraînement complet,v1 (uci),100,0.4,smishtank2023,Lawsuits/Settlements,6,100.0,
+svm_tfidf,réentraînement complet,v1 (uci),100,0.4,smishtank2023,Loans/Credit,1,100.0,
+svm_tfidf,réentraînement complet,v1 (uci),100,0.4,smishtank2023,Other,26,61.5,
+svm_tfidf,réentraînement complet,v1 (uci),100,0.4,smishtank2023,Prize/Contest,16,87.5,
+svm_tfidf,réentraînement complet,v1 (uci),100,0.4,smishtank2023,Wrong Number/Romance Scam,16,18.8,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),100,0.41,smishtank2023,Account Alert,85,97.6,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),100,0.41,smishtank2023,Advertisement,97,88.7,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),100,0.41,smishtank2023,Delivery,92,97.8,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),100,0.41,smishtank2023,Finance/Crypto,19,84.2,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),100,0.41,smishtank2023,Job Advertisement,11,90.9,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),100,0.41,smishtank2023,Lawsuits/Settlements,6,100.0,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),100,0.41,smishtank2023,Loans/Credit,1,100.0,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),100,0.41,smishtank2023,Other,26,57.7,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),100,0.41,smishtank2023,Prize/Contest,16,81.2,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),100,0.41,smishtank2023,Wrong Number/Romance Scam,16,18.8,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),100,0.46,smishtank2023,Account Alert,85,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),100,0.46,smishtank2023,Advertisement,97,95.9,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),100,0.46,smishtank2023,Delivery,92,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),100,0.46,smishtank2023,Finance/Crypto,19,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),100,0.46,smishtank2023,Job Advertisement,11,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),100,0.46,smishtank2023,Lawsuits/Settlements,6,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),100,0.46,smishtank2023,Loans/Credit,1,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),100,0.46,smishtank2023,Other,26,76.9,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),100,0.46,smishtank2023,Prize/Contest,16,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),100,0.46,smishtank2023,Wrong Number/Romance Scam,16,75.0,
+svm_tfidf,réentraînement complet,v1 (uci),2026,0.4,smishtank2023,Account Alert,85,90.6,
+svm_tfidf,réentraînement complet,v1 (uci),2026,0.4,smishtank2023,Advertisement,97,84.5,
+svm_tfidf,réentraînement complet,v1 (uci),2026,0.4,smishtank2023,Delivery,92,94.6,
+svm_tfidf,réentraînement complet,v1 (uci),2026,0.4,smishtank2023,Finance/Crypto,19,84.2,
+svm_tfidf,réentraînement complet,v1 (uci),2026,0.4,smishtank2023,Job Advertisement,11,90.9,
+svm_tfidf,réentraînement complet,v1 (uci),2026,0.4,smishtank2023,Lawsuits/Settlements,6,100.0,
+svm_tfidf,réentraînement complet,v1 (uci),2026,0.4,smishtank2023,Loans/Credit,1,100.0,
+svm_tfidf,réentraînement complet,v1 (uci),2026,0.4,smishtank2023,Other,26,57.7,
+svm_tfidf,réentraînement complet,v1 (uci),2026,0.4,smishtank2023,Prize/Contest,16,87.5,
+svm_tfidf,réentraînement complet,v1 (uci),2026,0.4,smishtank2023,Wrong Number/Romance Scam,16,18.8,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),2026,0.43,smishtank2023,Account Alert,85,97.6,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),2026,0.43,smishtank2023,Advertisement,97,88.7,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),2026,0.43,smishtank2023,Delivery,92,98.9,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),2026,0.43,smishtank2023,Finance/Crypto,19,84.2,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),2026,0.43,smishtank2023,Job Advertisement,11,90.9,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),2026,0.43,smishtank2023,Lawsuits/Settlements,6,100.0,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),2026,0.43,smishtank2023,Loans/Credit,1,100.0,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),2026,0.43,smishtank2023,Other,26,57.7,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),2026,0.43,smishtank2023,Prize/Contest,16,81.2,
+svm_tfidf,réentraînement complet,v2 (uci + mishra2022),2026,0.43,smishtank2023,Wrong Number/Romance Scam,16,18.8,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),2026,0.46,smishtank2023,Account Alert,85,98.8,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),2026,0.46,smishtank2023,Advertisement,97,95.9,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),2026,0.46,smishtank2023,Delivery,92,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),2026,0.46,smishtank2023,Finance/Crypto,19,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),2026,0.46,smishtank2023,Job Advertisement,11,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),2026,0.46,smishtank2023,Lawsuits/Settlements,6,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),2026,0.46,smishtank2023,Loans/Credit,1,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),2026,0.46,smishtank2023,Other,26,76.9,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),2026,0.46,smishtank2023,Prize/Contest,16,100.0,
+svm_tfidf,réentraînement complet,v3 (uci + mishra2022 + smishtank2023),2026,0.46,smishtank2023,Wrong Number/Romance Scam,16,68.8,
+roberta,commun,v1 (uci),42,63.9,smishtank2023,Account Alert,85,100.0,"[0.9802, 0.9828, 0.9857]"
+roberta,commun,v1 (uci),42,63.9,smishtank2023,Advertisement,97,94.8,"[0.9802, 0.9828, 0.9857]"
+roberta,commun,v1 (uci),42,63.9,smishtank2023,Delivery,92,100.0,"[0.9802, 0.9828, 0.9857]"
+roberta,commun,v1 (uci),42,63.9,smishtank2023,Finance/Crypto,19,89.5,"[0.9802, 0.9828, 0.9857]"
+roberta,commun,v1 (uci),42,63.9,smishtank2023,Job Advertisement,11,100.0,"[0.9802, 0.9828, 0.9857]"
+roberta,commun,v1 (uci),42,63.9,smishtank2023,Lawsuits/Settlements,6,100.0,"[0.9802, 0.9828, 0.9857]"
+roberta,commun,v1 (uci),42,63.9,smishtank2023,Loans/Credit,1,100.0,"[0.9802, 0.9828, 0.9857]"
+roberta,commun,v1 (uci),42,63.9,smishtank2023,Other,26,76.9,"[0.9802, 0.9828, 0.9857]"
+roberta,commun,v1 (uci),42,63.9,smishtank2023,Prize/Contest,16,100.0,"[0.9802, 0.9828, 0.9857]"
+roberta,commun,v1 (uci),42,63.9,smishtank2023,Wrong Number/Romance Scam,16,56.2,"[0.9802, 0.9828, 0.9857]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),42,9.9,smishtank2023,Account Alert,85,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),42,9.9,smishtank2023,Advertisement,97,94.8,"[0.9887, 0.9887, 0.9887]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),42,9.9,smishtank2023,Delivery,92,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),42,9.9,smishtank2023,Finance/Crypto,19,89.5,"[0.9887, 0.9887, 0.9887]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),42,9.9,smishtank2023,Job Advertisement,11,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),42,9.9,smishtank2023,Lawsuits/Settlements,6,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),42,9.9,smishtank2023,Loans/Credit,1,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),42,9.9,smishtank2023,Other,26,76.9,"[0.9887, 0.9887, 0.9887]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),42,9.9,smishtank2023,Prize/Contest,16,93.8,"[0.9887, 0.9887, 0.9887]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),42,9.9,smishtank2023,Wrong Number/Romance Scam,16,56.2,"[0.9887, 0.9887, 0.9887]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),42,16.1,smishtank2023,Account Alert,85,100.0,"[0.6916, 0.4922, 0.4812]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),42,16.1,smishtank2023,Advertisement,97,100.0,"[0.6916, 0.4922, 0.4812]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),42,16.1,smishtank2023,Delivery,92,100.0,"[0.6916, 0.4922, 0.4812]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),42,16.1,smishtank2023,Finance/Crypto,19,100.0,"[0.6916, 0.4922, 0.4812]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),42,16.1,smishtank2023,Job Advertisement,11,100.0,"[0.6916, 0.4922, 0.4812]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),42,16.1,smishtank2023,Lawsuits/Settlements,6,100.0,"[0.6916, 0.4922, 0.4812]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),42,16.1,smishtank2023,Loans/Credit,1,100.0,"[0.6916, 0.4922, 0.4812]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),42,16.1,smishtank2023,Other,26,100.0,"[0.6916, 0.4922, 0.4812]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),42,16.1,smishtank2023,Prize/Contest,16,100.0,"[0.6916, 0.4922, 0.4812]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),42,16.1,smishtank2023,Wrong Number/Romance Scam,16,100.0,"[0.6916, 0.4922, 0.4812]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),42,13.0,smishtank2023,Account Alert,85,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),42,13.0,smishtank2023,Advertisement,97,93.8,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),42,13.0,smishtank2023,Delivery,92,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),42,13.0,smishtank2023,Finance/Crypto,19,89.5,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),42,13.0,smishtank2023,Job Advertisement,11,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),42,13.0,smishtank2023,Lawsuits/Settlements,6,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),42,13.0,smishtank2023,Loans/Credit,1,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),42,13.0,smishtank2023,Other,26,80.8,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),42,13.0,smishtank2023,Prize/Contest,16,93.8,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),42,13.0,smishtank2023,Wrong Number/Romance Scam,16,56.2,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),42,24.0,smishtank2023,Account Alert,85,100.0,"[0.984, 0.9829, 0.9829]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),42,24.0,smishtank2023,Advertisement,97,99.0,"[0.984, 0.9829, 0.9829]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),42,24.0,smishtank2023,Delivery,92,100.0,"[0.984, 0.9829, 0.9829]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),42,24.0,smishtank2023,Finance/Crypto,19,94.7,"[0.984, 0.9829, 0.9829]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),42,24.0,smishtank2023,Job Advertisement,11,100.0,"[0.984, 0.9829, 0.9829]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),42,24.0,smishtank2023,Lawsuits/Settlements,6,100.0,"[0.984, 0.9829, 0.9829]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),42,24.0,smishtank2023,Loans/Credit,1,100.0,"[0.984, 0.9829, 0.9829]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),42,24.0,smishtank2023,Other,26,84.6,"[0.984, 0.9829, 0.9829]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),42,24.0,smishtank2023,Prize/Contest,16,100.0,"[0.984, 0.9829, 0.9829]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),42,24.0,smishtank2023,Wrong Number/Romance Scam,16,62.5,"[0.984, 0.9829, 0.9829]"
+roberta,commun,v1 (uci),100,64.0,smishtank2023,Account Alert,85,100.0,"[0.9772, 0.9857, 0.9884]"
+roberta,commun,v1 (uci),100,64.0,smishtank2023,Advertisement,97,92.8,"[0.9772, 0.9857, 0.9884]"
+roberta,commun,v1 (uci),100,64.0,smishtank2023,Delivery,92,100.0,"[0.9772, 0.9857, 0.9884]"
+roberta,commun,v1 (uci),100,64.0,smishtank2023,Finance/Crypto,19,89.5,"[0.9772, 0.9857, 0.9884]"
+roberta,commun,v1 (uci),100,64.0,smishtank2023,Job Advertisement,11,100.0,"[0.9772, 0.9857, 0.9884]"
+roberta,commun,v1 (uci),100,64.0,smishtank2023,Lawsuits/Settlements,6,100.0,"[0.9772, 0.9857, 0.9884]"
+roberta,commun,v1 (uci),100,64.0,smishtank2023,Loans/Credit,1,100.0,"[0.9772, 0.9857, 0.9884]"
+roberta,commun,v1 (uci),100,64.0,smishtank2023,Other,26,73.1,"[0.9772, 0.9857, 0.9884]"
+roberta,commun,v1 (uci),100,64.0,smishtank2023,Prize/Contest,16,100.0,"[0.9772, 0.9857, 0.9884]"
+roberta,commun,v1 (uci),100,64.0,smishtank2023,Wrong Number/Romance Scam,16,56.2,"[0.9772, 0.9857, 0.9884]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),100,9.6,smishtank2023,Account Alert,85,100.0,"[0.9887, 0.9909, 0.9886]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),100,9.6,smishtank2023,Advertisement,97,93.8,"[0.9887, 0.9909, 0.9886]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),100,9.6,smishtank2023,Delivery,92,100.0,"[0.9887, 0.9909, 0.9886]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),100,9.6,smishtank2023,Finance/Crypto,19,89.5,"[0.9887, 0.9909, 0.9886]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),100,9.6,smishtank2023,Job Advertisement,11,100.0,"[0.9887, 0.9909, 0.9886]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),100,9.6,smishtank2023,Lawsuits/Settlements,6,100.0,"[0.9887, 0.9909, 0.9886]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),100,9.6,smishtank2023,Loans/Credit,1,100.0,"[0.9887, 0.9909, 0.9886]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),100,9.6,smishtank2023,Other,26,76.9,"[0.9887, 0.9909, 0.9886]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),100,9.6,smishtank2023,Prize/Contest,16,93.8,"[0.9887, 0.9909, 0.9886]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),100,9.6,smishtank2023,Wrong Number/Romance Scam,16,56.2,"[0.9887, 0.9909, 0.9886]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),100,15.5,smishtank2023,Account Alert,85,100.0,"[0.8254, 0.5986, 0.5697]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),100,15.5,smishtank2023,Advertisement,97,100.0,"[0.8254, 0.5986, 0.5697]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),100,15.5,smishtank2023,Delivery,92,100.0,"[0.8254, 0.5986, 0.5697]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),100,15.5,smishtank2023,Finance/Crypto,19,100.0,"[0.8254, 0.5986, 0.5697]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),100,15.5,smishtank2023,Job Advertisement,11,100.0,"[0.8254, 0.5986, 0.5697]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),100,15.5,smishtank2023,Lawsuits/Settlements,6,100.0,"[0.8254, 0.5986, 0.5697]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),100,15.5,smishtank2023,Loans/Credit,1,100.0,"[0.8254, 0.5986, 0.5697]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),100,15.5,smishtank2023,Other,26,96.2,"[0.8254, 0.5986, 0.5697]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),100,15.5,smishtank2023,Prize/Contest,16,100.0,"[0.8254, 0.5986, 0.5697]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),100,15.5,smishtank2023,Wrong Number/Romance Scam,16,87.5,"[0.8254, 0.5986, 0.5697]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),100,12.7,smishtank2023,Account Alert,85,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),100,12.7,smishtank2023,Advertisement,97,94.8,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),100,12.7,smishtank2023,Delivery,92,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),100,12.7,smishtank2023,Finance/Crypto,19,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),100,12.7,smishtank2023,Job Advertisement,11,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),100,12.7,smishtank2023,Lawsuits/Settlements,6,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),100,12.7,smishtank2023,Loans/Credit,1,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),100,12.7,smishtank2023,Other,26,80.8,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),100,12.7,smishtank2023,Prize/Contest,16,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),100,12.7,smishtank2023,Wrong Number/Romance Scam,16,68.8,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),100,23.9,smishtank2023,Account Alert,85,100.0,"[0.9866, 0.9866, 0.9866]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),100,23.9,smishtank2023,Advertisement,97,99.0,"[0.9866, 0.9866, 0.9866]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),100,23.9,smishtank2023,Delivery,92,100.0,"[0.9866, 0.9866, 0.9866]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),100,23.9,smishtank2023,Finance/Crypto,19,100.0,"[0.9866, 0.9866, 0.9866]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),100,23.9,smishtank2023,Job Advertisement,11,100.0,"[0.9866, 0.9866, 0.9866]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),100,23.9,smishtank2023,Lawsuits/Settlements,6,100.0,"[0.9866, 0.9866, 0.9866]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),100,23.9,smishtank2023,Loans/Credit,1,100.0,"[0.9866, 0.9866, 0.9866]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),100,23.9,smishtank2023,Other,26,92.3,"[0.9866, 0.9866, 0.9866]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),100,23.9,smishtank2023,Prize/Contest,16,100.0,"[0.9866, 0.9866, 0.9866]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),100,23.9,smishtank2023,Wrong Number/Romance Scam,16,75.0,"[0.9866, 0.9866, 0.9866]"
+roberta,commun,v1 (uci),2026,63.6,smishtank2023,Account Alert,85,100.0,"[0.9762, 0.9857, 0.9857]"
+roberta,commun,v1 (uci),2026,63.6,smishtank2023,Advertisement,97,96.9,"[0.9762, 0.9857, 0.9857]"
+roberta,commun,v1 (uci),2026,63.6,smishtank2023,Delivery,92,100.0,"[0.9762, 0.9857, 0.9857]"
+roberta,commun,v1 (uci),2026,63.6,smishtank2023,Finance/Crypto,19,94.7,"[0.9762, 0.9857, 0.9857]"
+roberta,commun,v1 (uci),2026,63.6,smishtank2023,Job Advertisement,11,100.0,"[0.9762, 0.9857, 0.9857]"
+roberta,commun,v1 (uci),2026,63.6,smishtank2023,Lawsuits/Settlements,6,100.0,"[0.9762, 0.9857, 0.9857]"
+roberta,commun,v1 (uci),2026,63.6,smishtank2023,Loans/Credit,1,100.0,"[0.9762, 0.9857, 0.9857]"
+roberta,commun,v1 (uci),2026,63.6,smishtank2023,Other,26,80.8,"[0.9762, 0.9857, 0.9857]"
+roberta,commun,v1 (uci),2026,63.6,smishtank2023,Prize/Contest,16,93.8,"[0.9762, 0.9857, 0.9857]"
+roberta,commun,v1 (uci),2026,63.6,smishtank2023,Wrong Number/Romance Scam,16,62.5,"[0.9762, 0.9857, 0.9857]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),2026,9.4,smishtank2023,Account Alert,85,100.0,"[0.98, 0.9672, 0.9651]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),2026,9.4,smishtank2023,Advertisement,97,99.0,"[0.98, 0.9672, 0.9651]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),2026,9.4,smishtank2023,Delivery,92,100.0,"[0.98, 0.9672, 0.9651]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),2026,9.4,smishtank2023,Finance/Crypto,19,100.0,"[0.98, 0.9672, 0.9651]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),2026,9.4,smishtank2023,Job Advertisement,11,100.0,"[0.98, 0.9672, 0.9651]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),2026,9.4,smishtank2023,Lawsuits/Settlements,6,100.0,"[0.98, 0.9672, 0.9651]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),2026,9.4,smishtank2023,Loans/Credit,1,100.0,"[0.98, 0.9672, 0.9651]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),2026,9.4,smishtank2023,Other,26,88.5,"[0.98, 0.9672, 0.9651]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),2026,9.4,smishtank2023,Prize/Contest,16,100.0,"[0.98, 0.9672, 0.9651]"
+roberta,naïf (nouvelles seules),v2 (uci + mishra2022),2026,9.4,smishtank2023,Wrong Number/Romance Scam,16,62.5,"[0.98, 0.9672, 0.9651]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),2026,15.4,smishtank2023,Account Alert,85,100.0,"[0.8543, 0.6575, 0.6394]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),2026,15.4,smishtank2023,Advertisement,97,100.0,"[0.8543, 0.6575, 0.6394]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),2026,15.4,smishtank2023,Delivery,92,100.0,"[0.8543, 0.6575, 0.6394]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),2026,15.4,smishtank2023,Finance/Crypto,19,100.0,"[0.8543, 0.6575, 0.6394]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),2026,15.4,smishtank2023,Job Advertisement,11,100.0,"[0.8543, 0.6575, 0.6394]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),2026,15.4,smishtank2023,Lawsuits/Settlements,6,100.0,"[0.8543, 0.6575, 0.6394]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),2026,15.4,smishtank2023,Loans/Credit,1,100.0,"[0.8543, 0.6575, 0.6394]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),2026,15.4,smishtank2023,Other,26,100.0,"[0.8543, 0.6575, 0.6394]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),2026,15.4,smishtank2023,Prize/Contest,16,100.0,"[0.8543, 0.6575, 0.6394]"
+roberta,naïf (nouvelles seules),v3 (uci + mishra2022 + smishtank2023),2026,15.4,smishtank2023,Wrong Number/Romance Scam,16,100.0,"[0.8543, 0.6575, 0.6394]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),2026,12.7,smishtank2023,Account Alert,85,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),2026,12.7,smishtank2023,Advertisement,97,93.8,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),2026,12.7,smishtank2023,Delivery,92,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),2026,12.7,smishtank2023,Finance/Crypto,19,89.5,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),2026,12.7,smishtank2023,Job Advertisement,11,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),2026,12.7,smishtank2023,Lawsuits/Settlements,6,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),2026,12.7,smishtank2023,Loans/Credit,1,100.0,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),2026,12.7,smishtank2023,Other,26,76.9,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),2026,12.7,smishtank2023,Prize/Contest,16,93.8,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v2 (uci + mishra2022),2026,12.7,smishtank2023,Wrong Number/Romance Scam,16,56.2,"[0.9887, 0.9887, 0.9887]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),2026,23.9,smishtank2023,Account Alert,85,100.0,"[0.9841, 0.9841, 0.9841]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),2026,23.9,smishtank2023,Advertisement,97,99.0,"[0.9841, 0.9841, 0.9841]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),2026,23.9,smishtank2023,Delivery,92,100.0,"[0.9841, 0.9841, 0.9841]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),2026,23.9,smishtank2023,Finance/Crypto,19,100.0,"[0.9841, 0.9841, 0.9841]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),2026,23.9,smishtank2023,Job Advertisement,11,100.0,"[0.9841, 0.9841, 0.9841]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),2026,23.9,smishtank2023,Lawsuits/Settlements,6,100.0,"[0.9841, 0.9841, 0.9841]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),2026,23.9,smishtank2023,Loans/Credit,1,100.0,"[0.9841, 0.9841, 0.9841]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),2026,23.9,smishtank2023,Other,26,92.3,"[0.9841, 0.9841, 0.9841]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),2026,23.9,smishtank2023,Prize/Contest,16,100.0,"[0.9841, 0.9841, 0.9841]"
+roberta,replay (nouvelles + rappel),v3 (uci + mishra2022 + smishtank2023),2026,23.9,smishtank2023,Wrong Number/Romance Scam,16,68.8,"[0.9841, 0.9841, 0.9841]"

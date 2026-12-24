@@ -1,0 +1,13 @@
+model,regime,input_col,seed,threshold,margin,val_messages,queue_size,queue_share_pct,val_errors_total,val_errors_caught_by_queue
+roberta,full_finetune,text_raw,42,0.95,0.0493,776,38,4.9,3,2
+roberta,full_finetune,text_raw,100,0.37,0.3502,776,38,4.9,6,1
+roberta,full_finetune,text_raw,2026,0.41,0.3903,776,38,4.9,5,0
+roberta,full_finetune,text_masked,42,0.9,0.0953,776,38,4.9,2,0
+roberta,full_finetune,text_masked,100,0.45,0.4454,776,38,4.9,6,2
+roberta,full_finetune,text_masked,2026,0.67,0.3294,776,38,4.9,6,5
+xlm_roberta,frozen_backbone,text_raw,42,0.72,0.2631,776,38,4.9,4,4
+xlm_roberta,frozen_backbone,text_raw,100,0.59,0.3291,776,38,4.9,6,5
+xlm_roberta,frozen_backbone,text_raw,2026,0.63,0.3077,776,38,4.9,5,4
+svm_tfidf,standard,text_masked,42,0.42,0.3454,776,38,4.9,6,4
+svm_tfidf,standard,text_masked,100,0.45,0.3738,776,38,4.9,6,5
+svm_tfidf,standard,text_masked,2026,0.45,0.3757,776,38,4.9,5,4

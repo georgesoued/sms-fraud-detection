@@ -1,0 +1,13 @@
+model,regime,input_col,seed,n_val,epochs,macro_f1,ci95_low,ci95_high,auprc,ece,p95_latency_ms_cpu,train_time_s,n_params,device
+textcnn,standard,text_raw,42,776,8,0.9588,0.9315,0.9801,0.9764,0.0097,1.1268,2.61,523225,cuda
+textcnn,standard,text_raw,100,776,8,0.9584,0.9295,0.9789,0.9729,0.0132,1.2535,1.98,523225,cuda
+textcnn,standard,text_raw,2026,776,8,0.9598,0.9338,0.9806,0.9841,0.0147,1.2033,2.0,523225,cuda
+bilstm,standard,text_raw,42,776,8,0.95,0.9249,0.9703,0.984,0.028,3.0959,3.66,671873,cuda
+bilstm,standard,text_raw,100,776,8,0.9514,0.919,0.9743,0.9728,0.0153,3.0604,3.65,671873,cuda
+bilstm,standard,text_raw,2026,776,8,0.9632,0.9423,0.9818,0.9852,0.0265,3.0616,3.68,671873,cuda
+textcnn,standard,text_masked,42,776,8,0.9795,0.9626,0.9943,0.9837,0.0117,1.7926,2.05,506585,cuda
+textcnn,standard,text_masked,100,776,8,0.9705,0.9493,0.9873,0.9828,0.0068,1.2336,2.07,506585,cuda
+textcnn,standard,text_masked,2026,776,8,0.9734,0.9531,0.989,0.9791,0.0079,1.2218,2.08,506585,cuda
+bilstm,standard,text_masked,42,776,8,0.9711,0.9516,0.9879,0.9927,0.016,3.0812,3.77,655233,cuda
+bilstm,standard,text_masked,100,776,8,0.9568,0.9292,0.9766,0.9876,0.0128,2.9312,3.8,655233,cuda
+bilstm,standard,text_masked,2026,776,8,0.9457,0.9223,0.9717,0.9795,0.02,3.2246,3.84,655233,cuda
